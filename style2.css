@@ -1,0 +1,232 @@
+body{
+ margin: 0%;
+ padding: 0%;   
+background-color: hwb(205 12% 40%);
+font-family: 'Courier New', Courier, monospace;
+}
+nav{
+ background-color:darkblue;
+            height: 50px;
+            display:flex;
+            color: black;
+            justify-content: space-evenly;
+            align-items: center;
+}
+.name{
+font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            padding: 5px;
+            font-weight: bold;
+}
+.name:hover{
+    color: red;
+}
+ul{
+display: flex;
+gap: 20px;
+padding: 5px;
+}
+a{
+    text-decoration: none;
+    color: bold;
+}
+a:hover{
+    background-color: blue;
+    border: 2px blue;
+}
+button{
+background-color: white;
+border-radius: 10px;
+}
+h1{
+display: flex;
+justify-content: center;
+align-items: center;
+color:white;
+}
+#main{
+    
+    color:darkblue ;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    gap: 4rem;
+}
+.left{
+    height: 30%;
+    width: 40%;
+    border-radius: 50%;
+}
+img{
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+    box-shadow:0 0 10px blueviolet ;
+    display: flex;
+    align-items: center;
+    justify-content:space-evenly ;
+    margin-top: -30px ;
+}
+.right{
+     height: 70%;
+     width: 40%;
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     justify-content: center;
+}
+span{
+    color: darkblue;
+}
+.text{
+      width: 600px;
+    line-height: 1.5;
+    text-align: justify;
+    font-size: 16px;
+    margin-top: 0px;
+    margin-bottom: 80px;
+    color: white;
+}
+ h2{
+display: flex;
+flex-direction: column;
+align-items: center;
+margin-top: 120px;
+margin-bottom: -10px;
+}
+.section{
+    margin:60px ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+border-radius: 4px;
+}
+.paper{
+    width: 100px;
+    height: 50px;
+    background-color:darkblue ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid black;
+    padding: 10px;
+    margin: 10px;
+    box-shadow: 0 0 10px white;
+}
+.paper:hover{
+    background-color: lightseagreen;
+    border-radius: 2px solid white;
+}
+div h3{
+color: aliceblue;
+}
+.Contact{
+    height: 200px;
+    width: 400px;
+    background-color: rgba(255, 255, 255, 0.776);
+    margin: 30px auto ;
+    margin-bottom: 100px;
+    margin-top: -50px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 2px blueviolet;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+form{
+    margin-top:-4%;
+    padding-bottom: 4%;
+    border: 2px solid black;
+    border-radius: 2px;
+}
+form-div{
+    padding: 2px;
+    margin-top: 50%;
+    display: flex;
+    flex-direction: column;
+}
+label{
+    color: black;
+    display: block;
+    margin-bottom: 1px;
+    font-weight: bold;
+}
+textarea,input{
+    width: 90%;
+    padding: 3px;
+    border-radius: 8px;
+}
+textarea:focus,input:focus{
+    background-color: grey;
+}
+div button{
+    background-color: blue;
+    display: block;
+    margin: 0 auto;
+    transform: scale(1.5);
+    transition:background-color 03s;
+}
+div button:hover{
+    background-color: lightgreen;
+}
+@media(max-width:400%){
+    nav{
+        height:none;
+        width: small;
+    }
+ ul{
+    display: block;
+ }
+ button{
+    display: none;
+ } 
+ h1{
+    width: 10%;
+ }
+ .main{
+    height: 24px;
+    gap: 2rem;
+ }
+ .left{
+    height: 10%;
+    width: 20%;
+    border-radius:2px ;
+ }
+ .img{
+    height: 50px;
+    width: 50px;
+ }
+ .text{
+
+    width: 300px;
+    line-height: 1.5;
+ }
+ .section[
+
+margin: 20px;
+ ]
+ .paper{
+    box-sizing: border-box;
+    width:100%;
+    height: small;
+    padding-left: 0%;
+    padding-right: 0%;
+ }
+ .Contact{
+   margin: 14px auto ;
+    margin-bottom: 50px;
+    margin-top: -14px;
+    padding: 14px;
+width:100%
+ }
+ form{
+    margin-top:-2 ;
+    padding-bottom:2 ;
+ }
+ label{
+    padding-bottom:0.5px ;
+ }
+
+
+}
